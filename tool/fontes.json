@@ -1,0 +1,920 @@
+[
+  {
+    "name": "RioSP",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/ccr-rio-sp/tarifas-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | praca 1 | praca 2 | praca 3 | praca 4 | praca 5 | praca 6 | praca 7 | praca 8 | praca 9 | praca 10 | p8 fds | p9 fds | p10 fds | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 13,
+    "map": {
+      "F005": [
+        0
+      ],
+      "F006": [
+        1
+      ],
+      "F003": [
+        2
+      ],
+      "F004": [
+        2
+      ],
+      "F002": [
+        3
+      ],
+      "F001": [
+        5
+      ],
+      "F029": [
+        6
+      ],
+      "RJ8": [
+        7,
+        10
+      ],
+      "RJ9": [
+        8,
+        11
+      ],
+      "RJ10": [
+        9,
+        12
+      ]
+    }
+  },
+  {
+    "name": "EPR Régis",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/epr-regis/tarifas-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 1,
+    "map": {
+      "F007": [
+        0
+      ],
+      "F008": [
+        0
+      ],
+      "F009": [
+        0
+      ],
+      "F010": [
+        0
+      ],
+      "F011": [
+        0
+      ],
+      "F077": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Transbrasiliana",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/Transbrasiliana/tarifas-de-pedagio",
+    "header": "pracas de pedagio: p1, em onda verde/sp, p2, em jose bonifacio/sp, p3, em lins/sp, e p4, em marilia/sp | categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores (r$) | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 1,
+    "map": {
+      "F012": [
+        0
+      ],
+      "F013": [
+        0
+      ],
+      "F014": [
+        0
+      ],
+      "F015": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Motiva Minas SP",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/motiva-minas-sp/tarifas-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 1,
+    "map": {
+      "F016": [
+        0
+      ],
+      "F017": [
+        0
+      ],
+      "F064": [
+        0
+      ],
+      "F065": [
+        0
+      ],
+      "F066": [
+        0
+      ],
+      "F067": [
+        0
+      ],
+      "F068": [
+        0
+      ],
+      "F069": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Elovias",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/elovias/tarifas-de-pedagio/tarifas-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | praca 1 | praca 2 | praca 3 | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 3,
+    "map": {
+      "F019": [
+        0
+      ],
+      "F018": [
+        1
+      ],
+      "MG40": [
+        2
+      ]
+    }
+  },
+  {
+    "name": "Autopista Fluminense",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/autopista-fluminense/tarifas-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | p1 | p2 | p3 | p4 | p5 | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 5,
+    "map": {
+      "F020": [
+        0
+      ],
+      "F021": [
+        0
+      ],
+      "F022": [
+        0
+      ],
+      "F023": [
+        0
+      ],
+      "F024": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Ecovias Ponte",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/ecoponte/tarifas-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | praca 1 | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 1,
+    "map": {
+      "F025": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Ecovias Rio Minas",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/ecoriominas/revisoes-e-reajustes/tarifas-de-pedagios",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | praca 4 | praca 5 | praca 6 | praca 7 | praca 8 | praca 9 | praca 10 | praca 11 | praca 12 | praca 13 | praca 14 | praca 15 | 1 | automovel, caminhonete e furgao | 2 | simples | 1",
+    "width": 12,
+    "map": {
+      "F031": [
+        2
+      ],
+      "F026": [
+        3
+      ],
+      "F030": [
+        4
+      ],
+      "F052": [
+        5
+      ],
+      "F051": [
+        6
+      ],
+      "F050": [
+        7
+      ],
+      "F049": [
+        8
+      ],
+      "F048": [
+        9
+      ],
+      "F047": [
+        10
+      ],
+      "F046": [
+        11
+      ]
+    }
+  },
+  {
+    "name": "Via Cristais",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/via-cristais/revisoes-e-reajustes/tarifas-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | praca 1 | praca 2 | praca 3 | praca 4 | praca 5 | praca 6 | praca 7 | 1 | automovel, caminhonete e furgao | 2 | simples | 1",
+    "width": 7,
+    "map": {
+      "F032": [
+        0
+      ],
+      "F033": [
+        1
+      ],
+      "F034": [
+        2
+      ],
+      "F035": [
+        3
+      ],
+      "F036": [
+        4
+      ],
+      "F037": [
+        5
+      ],
+      "F038": [
+        6
+      ]
+    }
+  },
+  {
+    "name": "EPR Via Mineira",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/epr-via-mineira/tarifas-de-pedagios-via-mineira",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | praca 1 | praca 2 | praca 3 | 1 | automovel, caminhonete e furgao | 2 | simples | 1",
+    "width": 3,
+    "map": {
+      "F039": [
+        0
+      ],
+      "F040": [
+        0
+      ],
+      "F041": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Ecovias Minas Goiás",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/eco050/tarifas-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | praca 1 | praca 2 | praca 3 | praca 4 | praca 5 | praca 6 | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 6,
+    "map": {
+      "F146": [
+        0
+      ],
+      "F147": [
+        1
+      ],
+      "F043": [
+        2
+      ],
+      "F044": [
+        3
+      ],
+      "F045": [
+        4
+      ]
+    }
+  },
+  {
+    "name": "Ecovias Cerrado",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/ecovias-do-cerrado/tarifas-de-pedagio",
+    "header": "p1 a p7 | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 1,
+    "map": {
+      "F060": [
+        0
+      ],
+      "F061": [
+        0
+      ],
+      "F062": [
+        0
+      ],
+      "F063": [
+        0
+      ],
+      "F158": [
+        0
+      ],
+      "F159": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Ecovias Capixaba",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/ecovias-capixaba/tarifas-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | p1 | p2 | p3 | p4 | p5 | p6 | p7 | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 7,
+    "map": {
+      "F070": [
+        0
+      ],
+      "F071": [
+        1
+      ],
+      "F072": [
+        2
+      ],
+      "F073": [
+        3
+      ],
+      "F074": [
+        4
+      ],
+      "F075": [
+        5
+      ],
+      "F076": [
+        6
+      ]
+    }
+  },
+  {
+    "name": "Autopista Planalto Sul",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/autopista-planalto-sul/tarifas-de-pedagio-autopista-planalto-sul",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 1,
+    "map": {
+      "F078": [
+        0
+      ],
+      "F079": [
+        0
+      ],
+      "F116": [
+        0
+      ],
+      "F117": [
+        0
+      ],
+      "F118": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "EPR Litoral Pioneiro",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/epr-litoral-pioneiro/tarifas-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | p1 | p2 | p3 | p5 | p6 | p7 | p8 | p9 | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 8,
+    "map": {
+      "F080": [
+        0
+      ],
+      "F103": [
+        1
+      ],
+      "F090": [
+        2
+      ],
+      "F105": [
+        3
+      ],
+      "F104": [
+        4
+      ],
+      "F102": [
+        5
+      ],
+      "F091": [
+        6
+      ],
+      "F092": [
+        7
+      ]
+    }
+  },
+  {
+    "name": "Via Araucária",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/via-araucaria/tarifas-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | p1 | p2 | p3 | p4 | p5 | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 5,
+    "map": {
+      "F081": [
+        0
+      ],
+      "F082": [
+        1
+      ],
+      "F083": [
+        2
+      ],
+      "F095": [
+        3
+      ],
+      "F101": [
+        4
+      ]
+    }
+  },
+  {
+    "name": "Autopista Litoral Sul",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/autopista-litoral-sul/tarifas-de-pedagios",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 1,
+    "map": {
+      "F100": [
+        0
+      ],
+      "F108": [
+        0
+      ],
+      "F109": [
+        0
+      ],
+      "F110": [
+        0
+      ],
+      "F111": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "ViaCosteira",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/ccr-viacosteira/tarifas-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | p1, p2, p3 e p4 | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 1,
+    "map": {
+      "F112": [
+        0
+      ],
+      "F113": [
+        0
+      ],
+      "F114": [
+        0
+      ],
+      "F115": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "ViaSul",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/viasul/tarifas-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | pracas 1 a 7 | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 1,
+    "map": {
+      "F119": [
+        0
+      ],
+      "F120": [
+        0
+      ],
+      "F121": [
+        0
+      ],
+      "F122": [
+        0
+      ],
+      "F123": [
+        0
+      ],
+      "F124": [
+        0
+      ],
+      "F125": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Motiva Pantanal",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/motiva-pantanal/tarifas-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | p1 | p2 | p3 | p4 | p5 | p6 | p7 | p8 | p9 | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 9,
+    "map": {
+      "F126": [
+        0
+      ],
+      "F127": [
+        1
+      ],
+      "F128": [
+        2
+      ],
+      "F129": [
+        3
+      ],
+      "F130": [
+        4
+      ],
+      "F131": [
+        5
+      ],
+      "F132": [
+        6
+      ],
+      "F133": [
+        7
+      ],
+      "F134": [
+        8
+      ]
+    }
+  },
+  {
+    "name": "Nova Rota do Oeste",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/rota-do-oeste/tarifas-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | praca 1 | praca 2 | praca 3 | praca 4 | praca 5 | praca 6 | praca 7 | praca 8 | praca 9 | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 9,
+    "map": {
+      "F135": [
+        0
+      ],
+      "F141": [
+        1
+      ],
+      "F142": [
+        2
+      ],
+      "F143": [
+        3
+      ],
+      "F144": [
+        4
+      ],
+      "F145": [
+        5
+      ],
+      "F136": [
+        6
+      ],
+      "F137": [
+        7
+      ],
+      "F138": [
+        8
+      ]
+    }
+  },
+  {
+    "name": "Via Brasil BR-163",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/via-brasil/tarifas-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | p1 | p2 | p3 | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0 | -",
+    "width": 3,
+    "map": {
+      "F139": [
+        0
+      ],
+      "F140": [
+        1
+      ],
+      "F163": [
+        2
+      ]
+    }
+  },
+  {
+    "name": "Concebra",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/concebra/tarifas-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | praca 1 | praca 2 | praca 3 | praca 4 | praca 5 | praca 6 | praca 7 | praca 8 | praca 9 | praca 10 | praca 11 | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 11,
+    "map": {
+      "F148": [
+        0
+      ],
+      "F149": [
+        1
+      ]
+    }
+  },
+  {
+    "name": "Ecovias Araguaia",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/ecovias-araguaia/tarifas-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | p1 | p2 | p3 | p4 | p5 | p6 | p7 | p8 | p9 | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 9,
+    "map": {
+      "F161": [
+        0
+      ],
+      "F162": [
+        1
+      ],
+      "F151": [
+        2
+      ],
+      "F152": [
+        3
+      ],
+      "F153": [
+        4
+      ],
+      "F154": [
+        5
+      ],
+      "F155": [
+        6
+      ],
+      "F150": [
+        7
+      ],
+      "F160": [
+        8
+      ]
+    }
+  },
+  {
+    "name": "Nova 364",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/nova-364/tarifas-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | p1 | p2 | p3 | p4 | p5 | p6 | p7 | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 7,
+    "map": {
+      "RO1": [
+        0
+      ],
+      "RO2": [
+        1
+      ],
+      "RO3": [
+        2
+      ],
+      "RO4": [
+        3
+      ],
+      "RO5": [
+        4
+      ],
+      "RO6": [
+        5
+      ],
+      "RO7": [
+        6
+      ]
+    }
+  },
+  {
+    "name": "Nova 381",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/nova-381/tarifas-de-pedagio/tarifas-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | praca 1 | praca 2 | praca 3 | praca 4 | praca 5 | 1 | automovel, caminhonete e furgao | 2 | simples | 1",
+    "width": 5,
+    "map": {
+      "MG1": [
+        0
+      ],
+      "MG2": [
+        1
+      ],
+      "MG3": [
+        2
+      ],
+      "MG4": [
+        3
+      ],
+      "MG5": [
+        4
+      ]
+    }
+  },
+  {
+    "name": "Way 364",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/rota-agro/tarifas-de-pedagio/tarifas-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | p1 | p2 | p3 | p4 | p5 | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 5,
+    "map": {
+      "AG1": [
+        0
+      ],
+      "AG2": [
+        1
+      ],
+      "AG3": [
+        2
+      ],
+      "AG4": [
+        3
+      ],
+      "AG5": [
+        4
+      ]
+    }
+  },
+  {
+    "name": "Way 262",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/way-262/tarifas-de-pedagio/tarifas-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | praca 1 | praca 2 | praca 3 | praca 4 | praca 5 | praca 6 | 1 | automovel, caminhonete e furgao | 2 | simples | 1",
+    "width": 6,
+    "map": {
+      "F055": [
+        0
+      ],
+      "W2": [
+        1
+      ],
+      "F056": [
+        2
+      ],
+      "F057": [
+        3
+      ],
+      "W5": [
+        4
+      ],
+      "F058": [
+        5
+      ]
+    }
+  },
+  {
+    "name": "Way 153",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/rota-sertaneja/tarifas-de-pedagio/tarifas-de-pedagio",
+    "header": "categoria | tipos de veiculos | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | p1 | p2 | p3 | p4 | p5 | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 5,
+    "map": {
+      "F156": [
+        0
+      ],
+      "F157": [
+        1
+      ],
+      "F053": [
+        2
+      ],
+      "F054": [
+        3
+      ],
+      "F059": [
+        4
+      ]
+    }
+  },
+  {
+    "name": "Rota Verde Goiás",
+    "kind": "antt",
+    "url": "https://rotaverdegoias.com.br/pedagio/",
+    "header": "categoria deveiculo | tipo de veiculo | numerodeeixos | rodagem | multiplicadorda tarifa | valores a serem praticados (r$) | p1 | p2 | p3 | p4 | p5 | p6 | p7 | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 7,
+    "map": {
+      "RV1A": [
+        0
+      ],
+      "RV1B": [
+        0
+      ],
+      "RV4A": [
+        3
+      ],
+      "RV4B": [
+        3
+      ],
+      "RV6": [
+        5
+      ],
+      "RV7": [
+        6
+      ],
+      "RV3A": [
+        2
+      ],
+      "RV3B": [
+        2
+      ],
+      "RV2A": [
+        1
+      ],
+      "RV2B": [
+        1
+      ],
+      "RV5": [
+        4
+      ]
+    }
+  },
+  {
+    "name": "Litoral Norte",
+    "kind": "estadual",
+    "url": "https://www.clnorte.com.br/tarifas",
+    "header": "categoria | tipo de veiculo | n de eixos | valor ( dias uteis ) | valor ( finais de semana e feriados )",
+    "width": 2,
+    "map": {
+      "CLN1": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "name": "Bahia Norte",
+    "kind": "estadual",
+    "url": "https://www.cbnorte.com.br/tarifas",
+    "header": "categoria | tipo de veiculo | n de eixos | valor",
+    "width": 1,
+    "map": {
+      "CBA1": [
+        0
+      ],
+      "CBA2": [
+        0
+      ],
+      "CBA3": [
+        0
+      ],
+      "CBA4": [
+        0
+      ],
+      "CBA5": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Rota do Atlântico",
+    "kind": "estadual",
+    "url": "https://rotadoatlantico.com.br/tarifas",
+    "header": "categoria | tipo de veiculo | n de eixos | valor",
+    "width": 1,
+    "map": {
+      "CRA1": [
+        0
+      ],
+      "CRA2": [
+        0
+      ],
+      "CRA3": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Rota dos Coqueiros",
+    "kind": "estadual",
+    "url": "https://www.rotadoscoqueiros.com.br/tarifas",
+    "header": "categoria | tipo de veiculo | n de eixos | valor ( dias uteis ) | valor ( finais de semana e feriados )",
+    "width": 2,
+    "map": {
+      "CRC1": [
+        0,
+        1
+      ],
+      "CRC2": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "name": "Rota das Bandeiras",
+    "kind": "eixo",
+    "url": "https://www.rotadasbandeiras.com.br/show.aspx?idCanal=+uKQ0e5BDOr40d8cNsvSrA%3D%3D",
+    "header": "igarata sp-065 26,5 norte/sul | atibaia sp-065 79,9 norte/sul | itatiba sp-065 110,1 norte/sul | paulinia a sp-332 135,5 norte/sul | paulinia b sp-332 132,5 norte | engo. coelho sp-332 159,7 norte/sul | jundiai sp-360 77,1 norte/sul | louveira sp-063 10,4 leste/oeste",
+    "width": 8,
+    "map": {
+      "S019": [
+        0
+      ],
+      "S020": [
+        1
+      ],
+      "S021": [
+        2
+      ],
+      "S132": [
+        3
+      ],
+      "S131": [
+        4
+      ],
+      "S133": [
+        5
+      ],
+      "S154": [
+        6
+      ],
+      "S018": [
+        7
+      ]
+    }
+  }
+]
