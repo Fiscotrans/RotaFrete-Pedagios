@@ -54,6 +54,11 @@ def publish():
             'priced':sum(bool(r[7] or r[12].get('rates')) for r in rows),
             'freeFlow':sum(bool(r[12].get('flow')) for r in rows),
             'checkedSources':stats['ok'],'pending':len(stats['errors']),
+            'automatic':sum(bool(r[12].get('automatic')) for r in rows),
+            'review':sum(bool(r[12].get('review')) for r in rows),
+            'checkedImages':stats.get('images_checked',0),
+            'anttRows':stats.get('cadastro',{}).get('linhas'),
+            'anttChanges':stats.get('cadastro',{}).get('divergencias'),
             'sha256':sha256(raw.encode()).hexdigest()}
     save(OUT,dict(status,payload=raw))
     print(status)
@@ -62,6 +67,11 @@ def publish():
         with open(summary,'a',encoding='utf8') as f:
             print('## Pedágios do Brasil',file=f)
             print(f"{len(rows)} locais · {stats['ok']} tabelas conferidas · {len(stats['changes'])} alterações",file=f)
+            cad=stats.get('cadastro',{})
+            print(f"ANTT · {cad.get('linhas','indisponível')} linhas · {cad.get('divergencias','—')} diferenças. Imagens verificadas · {status['checkedImages']}",file=f)
+            for field in ('novos_ou_alterados','ausentes_ou_anteriores'):
+                for row in cad.get(field,[])[:30]:
+                    print('- '+field+' · '+re.sub(r'[^\w .,/-]', ' ', ' '.join(row[:6]))[:180],file=f)
             for name in stats['errors']:
                 print('- Conferir fonte mantida com o último valor válido — '+name,file=f)
 

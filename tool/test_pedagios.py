@@ -39,15 +39,75 @@ class Precos(unittest.TestCase):
                 up.save(dest,{'a':set()})
             self.assertEqual(json.loads(dest.read_bytes()),self.old)
 
-    def test_tabela_substituida(self):
-        image = b'imagem local'
-        refs = [{'url':'https://example.org/1.png', 'sha256':up.hashlib.sha256(image).hexdigest(),'id':1}]
-        def fake(url,binary=False):
-            return image if binary else refs[0]['url']
-        self.assertFalse(up.watch_eixo(refs,fake))
-        refs[0]['sha256']='alterado'
-        self.assertEqual(up.watch_eixo(refs,fake),[1])
-        self.assertEqual(up.watch_eixo(refs,lambda u:''),[1])
+    def test_antt_mudanca_e_duplicidade(self):
+        from cadastro import BASELINE, CAMPOS, comparar
+        baseline=json.loads(BASELINE.read_bytes())
+        rows=[dict(zip(CAMPOS,r)) for r in baseline]
+        self.assertEqual(comparar(baseline,rows[::-1])['divergencias'],0)
+        rows[0]['situacao']='Inativo'
+        self.assertEqual(comparar(baseline,rows)['divergencias'],2)
+        self.assertEqual(comparar(baseline,rows+rows[-1:])['divergencias'],3)
+        active={r[0] for r in json.loads(up.BASE.read_bytes())}
+        self.assertTrue(all(r[-1].startswith('!') or r[-1] in active for r in baseline))
+        with self.assertRaises(ValueError):
+            comparar(baseline,[])
+
+    def test_conferencia_de_imagens(self):
+        from monitor import check_images,sha256
+        url='https://example.org/1.png'
+        refs={'A':{'page':'https://example.org','files':{url:sha256(b'ok').hexdigest()}}}
+        cb=lambda u,binary=False: b'ok' if binary else url
+        self.assertIsNone(check_images(refs,cb)['A'])
+        self.assertTrue(check_images(refs,lambda u,binary=False:b'nova' if binary else url)['A'])
+        self.assertTrue(check_images(refs,lambda u:'outra')['A'])
+
+    def test_png_invalido(self):
+        from leitura_png import pixels
+        for data in (b'html',b'\x89PNG\r\n\x1a\n'+b'xxxxIHDR'+b'x'*17):
+            with self.assertRaises(ValueError):
+                pixels(data)
+
+    def test_motiva_sentidos_e_fim_de_semana(self):
+        from concessionarias import motiva
+        def field(k,v):
+            return f'element--{k} " data-elementValue="{v}"'
+        header=field('vehicleType','Comercial')+''.join(field('multiplier'+word+'Axle',n)
+            for n,word in enumerate('Two Three Four Five Six Seven Eight Nine'.split(),2))
+        gate=field('type','Toll')+field('title','Praça')+field('street','RJ')+field('priceCents','1840.0')+field('priceOnWeekendsCents','3060.0')
+        cols=motiva(header+gate+gate,up.norm)[1]
+        self.assertEqual([m['6'] for m in cols],[11040,18360])
+        with self.assertRaises(ValueError):
+            motiva(header+gate+gate.replace('1840','2100'),up.norm)
+        with self.assertRaises(ValueError):
+            motiva(header.replace('Six','Five')+gate,up.norm)
+
+    def test_manual_e_tag(self):
+        from concessionarias import arteris
+        page='<title>SP</title><table><tr><th>Cat</th><th>Tipo</th><th>Numero de eixos</th><th>Pagamento manual</th><th>Vias de pagamento automatico</th></tr>'
+        for n in range(2,10):
+            page+=f'<tr><td>{n}</td><td>Caminhão</td><td>{n}</td><td>R$ {n*10},10</td><td>R$ {n*9},00</td></tr>'
+        page+='</table>'
+        self.assertEqual(arteris(page,up.norm,up.cents,up.Tables)[1][0]['6'],6010)
+        with self.assertRaises(ValueError):
+            arteris(page.replace('Pagamento manual','Automático'),up.norm,up.cents,up.Tables)
+
+    def test_cobertura_e_precos(self):
+        import re
+        rows=json.loads(up.BASE.read_bytes())
+        gates={r[0]:r for r in rows}
+        self.assertTrue(all(re.fullmatch('[A-Z]{2}-[0-9]{3}',r[2]) for r in rows))
+        self.assertTrue(all(r[7] or r[12].get('rates') or r[12].get('review') for r in rows))
+        for key in ['F027','F028','F091','F092','S001','S028','S075']:
+            self.assertTrue(gates[key][12]['review'])
+        self.assertEqual(gates['F027'][8],'Ecovias Rio Minas')
+        self.assertNotIn('9',gates['S140'][12]['rates'][0])
+        self.assertNotIn('8',gates['RJ116P1'][12]['rates'][0])
+        self.assertEqual(gates['VIALAGOS'][12]['period'],'weekend')
+        for row in rows:
+            if not row[12].get('automatic') or row[7] is None:
+                continue
+            for n,c in row[12]['rates'][0].items():
+                self.assertEqual(c,row[7]*int(n))
 
     def test_coerencia_do_catalogo(self):
         gates = json.loads(up.BASE.read_bytes())

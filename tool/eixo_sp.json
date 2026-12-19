@@ -2,106 +2,127 @@
   {
     "id": 1,
     "url": "https://eixosp.com.br/wp-content/uploads/2026/06/P1-Rio-Claro.png",
-    "sha256": "6d6a10c25c4498de25c160e2b80e9a856a699e89055deec6b970498f78400870"
+    "sha256": "6d6a10c25c4498de25c160e2b80e9a856a699e89055deec6b970498f78400870",
+    "layout": "135f611bbb7da437150fd6fd034858f6c8ec25a9e03bbfb2fbdc03a131859018"
   },
   {
     "id": 2,
     "url": "https://eixosp.com.br/wp-content/uploads/2026/06/P2-Itirapina.png",
-    "sha256": "2f2fb4faa01cf01b98903734d7668d2ef3c7d4cde78b973c5495a1f6143d9633"
+    "sha256": "2f2fb4faa01cf01b98903734d7668d2ef3c7d4cde78b973c5495a1f6143d9633",
+    "layout": "016e026f254757963eae19906f1295ddfff784fb08b07b060ff01ec8884712b3"
   },
   {
     "id": 3,
     "url": "https://eixosp.com.br/wp-content/uploads/2026/06/P3-Brotas.png",
-    "sha256": "ec4fdb27c379c181a0119b5718ad63e391ffb256688f52305edf0305715e2e55"
+    "sha256": "ec4fdb27c379c181a0119b5718ad63e391ffb256688f52305edf0305715e2e55",
+    "layout": "2cddaf4763cd70af10f743115e26310983655f67402972267877a6c0b7b30ad6"
   },
   {
     "id": 4,
     "url": "https://eixosp.com.br/wp-content/uploads/2026/06/P4-Dois-Corregos.png",
-    "sha256": "5e8ae415e3c05c2012eb975bac3ae7fa3b87efe4eb8c8355597869faba8888f8"
+    "sha256": "5e8ae415e3c05c2012eb975bac3ae7fa3b87efe4eb8c8355597869faba8888f8",
+    "layout": "9715dd06c796bff1d6adbb350278911f1eb873260b6b0745d5e4cb7908391e4a"
   },
   {
     "id": 5,
     "url": "https://eixosp.com.br/wp-content/uploads/2026/06/P5-Jau.png",
-    "sha256": "739a3a65afdc06c70da683ad3ed1b08574f32d3a2f673fcd16a0d46f7a9c3240"
+    "sha256": "739a3a65afdc06c70da683ad3ed1b08574f32d3a2f673fcd16a0d46f7a9c3240",
+    "layout": "e8485a96d9de3ba313a30551dc23a6b6418237011f51813a1d8b232116ee7467"
   },
   {
     "id": 6,
     "url": "https://eixosp.com.br/wp-content/uploads/2026/06/P6-Piracicaba.png",
-    "sha256": "385fe7d41802c39e5caa8b3e4c7631c741f4c925c21c0fab74f9fee5af792b35"
+    "sha256": "385fe7d41802c39e5caa8b3e4c7631c741f4c925c21c0fab74f9fee5af792b35",
+    "layout": "78269d0c2bd4e566d92d728a09acacf6cdb11ad7b26fa0fb84dac2948ffd9b0f"
   },
   {
     "id": 7,
     "url": "https://eixosp.com.br/wp-content/uploads/2026/06/P7-Sao-Pedro-I.png",
-    "sha256": "34dff9b9665dbf8780deea1b3ed9b39b7e991c68cb8a366841317a430c17c2c9"
+    "sha256": "34dff9b9665dbf8780deea1b3ed9b39b7e991c68cb8a366841317a430c17c2c9",
+    "layout": "ec8285fb43c06e572b6acddc6059467ddf8e80a1dfd35653e1dcee12f98c8384"
   },
   {
     "id": 8,
     "url": "https://eixosp.com.br/wp-content/uploads/2026/06/P8-Sao-Pedro-II.png",
-    "sha256": "4858969894e0be094095ceed278c6bbdd8469d5d9c67093daae8ba13a3892599"
+    "sha256": "4858969894e0be094095ceed278c6bbdd8469d5d9c67093daae8ba13a3892599",
+    "layout": "bbe6215fcf40f952fe4ba7069d963513eeed53ef4248be7447e2102675a0d104"
   },
   {
     "id": 9,
     "url": "https://eixosp.com.br/wp-content/uploads/2026/06/P9-Torrinha.png",
-    "sha256": "2cf461677bc86a2198725a42bc9429eb08f8c032d2ac2609f99f973ce9c6aeed"
+    "sha256": "2cf461677bc86a2198725a42bc9429eb08f8c032d2ac2609f99f973ce9c6aeed",
+    "layout": "cbdedc25d9697fcaae9dc1aa3a968aabfd6dee7ce7238f28edb471f7dcd7c88a"
   },
   {
     "id": 10,
     "url": "https://eixosp.com.br/wp-content/uploads/2026/06/P10-Piratininga.png",
-    "sha256": "802dc58d0a5cb7b0ce6ec41e6d01843355bdb5536aae1ac31584c91dd1a9e940"
+    "sha256": "802dc58d0a5cb7b0ce6ec41e6d01843355bdb5536aae1ac31584c91dd1a9e940",
+    "layout": "8820d3887f53c6ffe6b8a4a8e98dc12bfe25f3e8846b78660133795fe9c199bf"
   },
   {
     "id": 11,
     "url": "https://eixosp.com.br/wp-content/uploads/2026/06/P11-Garca.png",
-    "sha256": "e870617aa0aaabb4270d530f346189b6da71d698cd39e9e0b684d97065354cf7"
+    "sha256": "e870617aa0aaabb4270d530f346189b6da71d698cd39e9e0b684d97065354cf7",
+    "layout": "8091eed57463f945dc2477458fac56a6dcbe8c447f34a5c4ba36eb45d4bdafa8"
   },
   {
     "id": 12,
     "url": "https://eixosp.com.br/wp-content/uploads/2026/06/P12-Oriente.png",
-    "sha256": "3189acb14f54a90925d50aa86d6cdbec78ae9bed43f31c904d33f37c581c1569"
+    "sha256": "3189acb14f54a90925d50aa86d6cdbec78ae9bed43f31c904d33f37c581c1569",
+    "layout": "ed7972f98263a3b8c33cbf32392ffbbf2545b4c5e17c5338268cc74d5f6f1482"
   },
   {
     "id": 13,
     "url": "https://eixosp.com.br/wp-content/uploads/2026/06/P13-Parapua.png",
-    "sha256": "4cc21ce367543dd9bbf0ed989779bc290e976a44a1c097f65c73e0cfbcb0b1d0"
+    "sha256": "4cc21ce367543dd9bbf0ed989779bc290e976a44a1c097f65c73e0cfbcb0b1d0",
+    "layout": "89548a27089a746658875c827033ff0d6e5aee52da3c19fe7800a87b04645f96"
   },
   {
     "id": 14,
     "url": "https://eixosp.com.br/wp-content/uploads/2026/06/P14-Inubia-Paulista.png",
-    "sha256": "93cb0dc7788af6916f081f5c4a8ee804929d2319662c9e8f8fb421fc73304c56"
+    "sha256": "93cb0dc7788af6916f081f5c4a8ee804929d2319662c9e8f8fb421fc73304c56",
+    "layout": "d5c574d9f63ab4ab65fad00999253e0bc837e711c4ffa543fe3732521c78babf"
   },
   {
     "id": 15,
     "url": "https://eixosp.com.br/wp-content/uploads/2026/06/P15-Pacaembu.png",
-    "sha256": "16a08c20bffc7e39a31e3abacbef09995b9f3a23ad75a23c3ea64152e5d9f144"
+    "sha256": "16a08c20bffc7e39a31e3abacbef09995b9f3a23ad75a23c3ea64152e5d9f144",
+    "layout": "86c800fb078661032df10470999fd53222cafd164a2695cbca3a61deea7b89f1"
   },
   {
     "id": 16,
     "url": "https://eixosp.com.br/wp-content/uploads/2026/06/P16-Indiana.png",
-    "sha256": "4117ab88e17068d70dea269e22ab39ddb276ed7bfb535ffc5c60b6b0f0498a73"
+    "sha256": "4117ab88e17068d70dea269e22ab39ddb276ed7bfb535ffc5c60b6b0f0498a73",
+    "layout": "ff85bc8190176dd6f016af09814654ca23a92b770161bc87c23e98c4d2cd6d41"
   },
   {
     "id": 17,
     "url": "https://eixosp.com.br/wp-content/uploads/2026/06/P17-Paraguacu-Paulista.png",
-    "sha256": "c27144094113ed884967bac6b780cb8fc91359c397a88f3af83a635f8dc5970b"
+    "sha256": "c27144094113ed884967bac6b780cb8fc91359c397a88f3af83a635f8dc5970b",
+    "layout": "5770a293126003d46892de477e1a7666fed540eb6cb3edb9313ba0f713769621"
   },
   {
     "id": 18,
     "url": "https://eixosp.com.br/wp-content/uploads/2026/06/P18-Rancharia.png",
-    "sha256": "f50e5d93c4a696ebbe73679ca4e6d5bba872618768ff00e4c3ec0ebb40b16c00"
+    "sha256": "f50e5d93c4a696ebbe73679ca4e6d5bba872618768ff00e4c3ec0ebb40b16c00",
+    "layout": "3468a103abb85de7e471a860260e4be42ed18159167f556720415da2f37fa99d"
   },
   {
     "id": 19,
     "url": "https://eixosp.com.br/wp-content/uploads/2026/06/P19-Martinopolis.png",
-    "sha256": "6b43487856522e88b654d88d6505feb2b05eaede18f2931d375460bf6315b34c"
+    "sha256": "6b43487856522e88b654d88d6505feb2b05eaede18f2931d375460bf6315b34c",
+    "layout": "9432bb901dcfbfb3bc22e7217c890bf958808c2a6b38ed55b8a38ba36f65a03f"
   },
   {
     "id": 20,
     "url": "https://eixosp.com.br/wp-content/uploads/2026/06/P20-Santa-Mercedes.png",
-    "sha256": "d55261d25f84a33f50c28ed1fb6ef55e91a1145e2f5fac0d39f515df6a1d69df"
+    "sha256": "d55261d25f84a33f50c28ed1fb6ef55e91a1145e2f5fac0d39f515df6a1d69df",
+    "layout": "934b9244756b55b4e66bebe5c73d67828ceb25e39285a82479d4fa46933b967c"
   },
   {
     "id": 21,
     "url": "https://eixosp.com.br/wp-content/uploads/2026/06/P21-Cabralia-Paulista.png",
-    "sha256": "36a7675706e1b30a69dd60f39aef2c946f6de8704867cbc62c1499597b7bb865"
+    "sha256": "36a7675706e1b30a69dd60f39aef2c946f6de8704867cbc62c1499597b7bb865",
+    "layout": "72235849106e3980fcb4410bc031d34e08bdf5cb8a875a71b69f19c530c96b98"
   }
 ]

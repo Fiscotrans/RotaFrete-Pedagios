@@ -6,7 +6,11 @@ O catálogo é uma referência de planejamento para transporte de carga. A cober
 
 ## Atualização
 
-O GitHub Actions verifica as fontes diariamente às 08h23 UTC, com horário de execução sujeito à fila do GitHub. O mantenedor pode também executar **Actions → Atualizar pedágios → Run workflow**. O resumo da execução indica as fontes com pendência. Com falha em metade ou mais das fontes de coleta, a publicação é interrompida. Com falhas isoladas, são preservados os preços e a data da última consulta válida na fonte correspondente. Preços de tabelas em imagem são revisados manualmente. A rotina observa a troca das 21 tabelas da Eixo SP.
+O GitHub Actions verifica as fontes diariamente às 08h23 UTC, com horário de execução sujeito à fila do GitHub. O mantenedor pode também executar **Actions → Atualizar pedágios → Run workflow**. O resumo da execução indica as fontes com pendência. Com falha em metade ou mais das fontes de coleta, a publicação é interrompida. Com falhas isoladas, são preservados os preços e a data da última consulta válida na fonte correspondente. A Eixo SP usa reconhecimento de dígitos por correspondência exata, com verificação da praça, layout e coerência dos oito valores comerciais. Outras 26 imagens recebem verificação de alterações sem publicação cega de preços. O cadastro da ANTT também é consultado diariamente.
+
+[Ver cobertura por UF e a revisão dos 48 registros pendentes](COBERTURA.md). A revisão de 19/12/2026 inclui 482 registros em 16 UFs, com 71 em Free Flow e 328 associados às 68 fontes de atualização de preços. O campo pending informa erros de coleta. O campo review informa quantos registros exigem conferência na rota. Eles são independentes.
+
+O relatório de diferenças cadastrais fica em build/pedagios/ultima.json e no resumo do GitHub Actions. Antes de mudar tool/referencia_antt.json, confirme o contrato, a situação da cobrança e o sentido. As colunas estão na ordem de CAMPOS em tool/cadastro.py, seguidas pelo ID ou pela justificativa de exclusão. A referência de imagens está em tool/imagens.json. Uma mudança de layout ou de endereço exige conferir a fonte antes de atualizar o mapeamento.
 
 Para preparar uma revisão local, use Python 3.10 ou superior na raiz do repositório. O atualizador só usa a biblioteca padrão.
 

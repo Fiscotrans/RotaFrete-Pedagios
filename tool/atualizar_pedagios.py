@@ -4,7 +4,7 @@ from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
 import argparse
-import hashlib
+from concessionarias import extra
 import json
 import os
 import re
@@ -127,7 +127,7 @@ def parse(content, kind):
 def download(url, binary=False):
     if not url.startswith('https://'):
         raise ValueError('use HTTPS')
-    req = urllib.request.Request(url, headers={'User-Agent': 'RotaFrete/0.3 (consulta de tarifas publicas)'})
+    req = urllib.request.Request(url, headers={'User-Agent': 'RotaFrete/0.4 (consulta de tarifas publicas)'})
     with urllib.request.urlopen(req, timeout=14) as resp:
         if not resp.url.startswith('https://') or resp.status != 200:
             raise ValueError('resposta inesperada')
@@ -142,32 +142,14 @@ def download(url, binary=False):
         return data.decode('latin1')
 
 
-def watch_eixo(refs, fetch=None):
-    # A concessionária publica PNGs. Detecta troca de URL ou de conteúdo
-    # sem atribuir ao caminhão o valor de outra linha por erro de OCR.
-    if fetch is None:
-        fetch = download
-    page = fetch('https://eixosp.com.br/tarifas/')
-    changed = []
-
-    def check(item):
-        if item['url'] not in page:
-            return item['id']
-        try:
-            data = fetch(item['url'], binary=True)
-            if hashlib.sha256(data).hexdigest() == item['sha256']:
-                return None
-        except Exception:
-            pass
-        return item['id']
-
-    with ThreadPoolExecutor(max_workers=2) as pool:
-        changed.extend(i for i in pool.map(check, refs) if i is not None)
-    return changed
-
-
 def extract(src, content):
-    head, cols = parse(content, src['kind'])
+    if src['kind'] in ('eixo','antt','estadual'):
+        head, cols = parse(content, src['kind'])
+    else:
+        head, cols = extra(src['kind'],content,norm,cents,Tables,download)
+    for group in src.get('same',[]):
+        if any(cols[i]!=cols[group[0]] for i in group):
+            raise ValueError('praças ou sentidos antes equivalentes divergiram')
     if head != src['header'] or len(cols) != src['width']:
         raise ValueError('cabeçalho ou ordem de praças alterada')
     result = {}
@@ -194,9 +176,9 @@ def stage(src, by_id, content, today, initial=False):
                     raise ValueError('categorias alteradas')
                 if any(abs(after[n]-v) > 0.25*v for n,v in before.items()):
                     raise ValueError('variação acima de 25% para revisão')
-        # Reutiliza a proporcionalidade apenas nas tabelas federais lineares.
+        # Só extrapolar quando a publicação prevê uma tarifa unitária linear.
         base = matrix[0]['6'] // 6
-        linear = src['kind'] in ('antt','eixo') and all(v == base*int(n) for n,v in matrix[0].items())
+        linear = src['kind'] in ('antt','eixo','motiva','viarondon') and all(v == base*int(n) for n,v in matrix[0].items())
         row[7] = base if linear else None
         row[9] = src['url']
         info.update(rates=matrix, checked=today, automatic=True)
@@ -255,17 +237,15 @@ def main():
             by_id.update(updates)
             report['ok'] += 1
             report['points'] += len(updates)
-    if report['ok']:
-        try:
-            refs = json.loads((SOURCES.parent/'eixo_sp.json').read_bytes())
-            pending = watch_eixo(refs)
-            report['images_checked'] = len(refs)-len(pending)
-            if pending:
-                raise ValueError('conferir imagens ' + ', '.join(f'P{i}' for i in pending))
-            print('Eixo SP - 21 tabelas em imagem sem alteração.')
-        except Exception as err:
-            report['errors']['Eixo SP'] = str(err)[:180]
-            print('Eixo SP - mantida a referência anterior. Revisar:', err)
+    from cadastro import conferir
+    from monitor import monitor
+    monitor(report,download)
+    try:
+        report['cadastro']=conferir(download)
+        if report['cadastro']['divergencias']:
+            report['errors']['Cadastro ANTT']='conferir alterações cadastrais'
+    except Exception as err:
+        report['errors']['Cadastro ANTT']=str(err)[:180]
     print(report['ok'], 'fontes conferidas,',report['points'],'locais,',len(report['changes']),'reajustes,',len(report['errors']),'pendências.')
     if not args.simular:
         if BASE.read_bytes() != before:

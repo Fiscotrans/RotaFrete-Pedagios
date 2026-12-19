@@ -119,6 +119,9 @@
       ],
       "F069": [
         0
+      ],
+      "SP381S": [
+        0
       ]
     }
   },
@@ -212,6 +215,12 @@
       ],
       "F046": [
         11
+      ],
+      "F027": [
+        0
+      ],
+      "F028": [
+        1
       ]
     }
   },
@@ -284,6 +293,9 @@
       ],
       "F045": [
         4
+      ],
+      "MG050P6": [
+        5
       ]
     }
   },
@@ -310,6 +322,9 @@
         0
       ],
       "F159": [
+        0
+      ],
+      "GO364P5": [
         0
       ]
     }
@@ -916,5 +931,697 @@
         7
       ]
     }
+  },
+  {
+    "name": "RodoAnel Oeste",
+    "kind": "motiva",
+    "url": "https://rodovias.motiva.com.br/anel-oeste/servicos/calcular-pedagio/",
+    "header": "praca anhanguera externa - p06 sp 21 - rodonael mario covas, km 6 | praca anhanguera interna norte - p05 sp 21 - rodonael mario covas, km 6 | praca anhanguera interna sul - p04 sp 21 - rodonael mario covas, km 7 | praca bandeirantes externa - p03 sp 21 - rodonael mario covas, km 3 | praca bandeirantes interna - p02 sp 21 - rodonael mario covas, km 3 | praca castello branco externa - p08 sp 21 - rodonael mario covas, km 14 | praca castello branco interna - p07 sp 21 - rodonael mario covas, km 15 | praca padroeira externa - p10 sp 21 - rodonael mario covas, km 19 | praca padroeira interna - p09 sp 21 - rodonael mario covas, km 20 | praca raimundo magalhaes - p01 sp 21 - rodonael mario covas, km 00 | praca raposo tavares externa - p12 sp 21 - rodonael mario covas, km 24 | praca raposo tavares interna - p11 sp 21 - rodonael mario covas, km 24 | praca regis bittencourt - p13 sp 21 - rodonael mario covas, km 25",
+    "width": 13,
+    "map": {
+      "ROD6": [
+        0
+      ],
+      "ROD5": [
+        1
+      ],
+      "S003": [
+        2
+      ],
+      "ROD3": [
+        3
+      ],
+      "S002": [
+        4
+      ],
+      "S004": [
+        5
+      ],
+      "S005": [
+        6
+      ],
+      "ROD10": [
+        7
+      ],
+      "S006": [
+        8
+      ],
+      "S001": [
+        9
+      ],
+      "ROD12": [
+        10
+      ],
+      "S007": [
+        11
+      ],
+      "S008": [
+        12
+      ]
+    }
+  },
+  {
+    "name": "Motiva Sorocabana",
+    "kind": "motiva",
+    "url": "https://rodovias.motiva.com.br/sorocabana/servicos/calcular-pedagio/",
+    "header": "portico de aracoiaba da serra sp 270 - rodovia raposo tavares | portico de sao roque sp 270 - rodovia raposo tavares | portico de sorocaba sp 270 - rodovia raposo tavares | praca de itu sp 280 - rodovia castello branco, km 72+800 | praca de sorocaba sp 075 - rodovia senador jose ermirio de moraes, km 13+300",
+    "width": 5,
+    "map": {
+      "FF1639759928": [
+        0
+      ],
+      "FF13202603774": [
+        1
+      ],
+      "FF13202609154": [
+        2
+      ],
+      "S074": [
+        3
+      ],
+      "S026": [
+        4
+      ]
+    }
+  },
+  {
+    "name": "Motiva Paraná",
+    "kind": "motiva",
+    "url": "https://rodovias.motiva.com.br/prvias/servicos/calcular-pedagio/",
+    "header": "portico de maua da serra norte br-376 - rodovia do cafe | portico de maua da serra sul br-376 - rodovia do cafe | portico de tamarana norte pr-445 - rodovia celso garcia cid | portico de tamarana sul pr-445 - rodovia celso garcia cid | praca de imbau br-376 | praca de ortigueira br-376 | praca de sertaneja pr-323 | praca de tibagi br-376 | praca de witmarsum br-376",
+    "width": 9,
+    "map": {
+      "MPBR-376": [
+        0
+      ],
+      "MP445": [
+        2
+      ],
+      "F097": [
+        4
+      ],
+      "F096": [
+        5
+      ],
+      "F107": [
+        6
+      ],
+      "F098": [
+        7
+      ],
+      "F099": [
+        8
+      ]
+    },
+    "same": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  },
+  {
+    "name": "AutoBAn",
+    "kind": "motiva",
+    "url": "https://rodovias.motiva.com.br/autoban/servicos/calcular-pedagio/",
+    "header": "praca de caieiras sp 330 - rodovia anhanguera, km 36 | praca de campo limpo sp 348 - rodovia bandeirantes, km 39 | praca de itupeva sp 348 - rodovia bandeirantes, km 77 | praca de limeira sp 330 - rodovia anhanguera, km 152 | praca de limeira sp 348 - rodovia bandeirantes, km 159 | praca de nova odessa sp 330 - rodovia anhanguera, km 117 | praca de perus sp 330 - rodovia anhanguera, km 26 | praca de sumare sp 348 - rodovia bandeirantes, km 115 | praca de valinhos sp 330 - rodovia anhanguera, km 81 | praca de valinhos sp 330 - rodovia anhanguera, km 82",
+    "width": 10,
+    "map": {
+      "S148": [
+        0
+      ],
+      "S149": [
+        1
+      ],
+      "S150": [
+        2
+      ],
+      "S124": [
+        3
+      ],
+      "S152": [
+        4
+      ],
+      "S123": [
+        5
+      ],
+      "S121": [
+        6
+      ],
+      "S151": [
+        7
+      ],
+      "S122": [
+        8
+      ]
+    },
+    "same": [
+      [
+        8,
+        9
+      ]
+    ]
+  },
+  {
+    "name": "SPVias",
+    "kind": "motiva",
+    "url": "https://rodovias.motiva.com.br/spvias/servicos/calcular-pedagio/",
+    "header": "praca de alambari sp 270 - rodovia raposo tavares, km 135 | praca de avare sp 255 | praca de buri sp 258 - francisco alves negrao, km 250 | praca de gramadao sp 127 - rodovia antonio romano schincariol, km 196 | praca de iaras sp 280 - rodovia castello branco, km 278 | praca de itarare sp 258 - francisco alves negrao, km 326 | praca de itatinga sp 280 - rodovia castello branco, km 208 | praca de morro alto i sp 127 - rodovia francisco da silva pontes, km 128 | praca de morro alto ii sp 127 - rodovia francisco da silva pontes, km 133 | praca de quadra sp 280 - rodovia castello branco, km 158",
+    "width": 10,
+    "map": {
+      "S064": [
+        0
+      ],
+      "S059": [
+        1
+      ],
+      "S062": [
+        2
+      ],
+      "S037": [
+        3
+      ],
+      "S079": [
+        4
+      ],
+      "S063": [
+        5
+      ],
+      "S078": [
+        6
+      ],
+      "S035": [
+        7
+      ],
+      "S036": [
+        8
+      ],
+      "S077": [
+        9
+      ]
+    }
+  },
+  {
+    "name": "ViaRondon",
+    "kind": "viarondon",
+    "url": "https://viarondon.com.br/tarifas-via-rondon/",
+    "header": "castilho km 655 | guaracai km 621 | lavinia km 590 | rubiacea km 582 | glicerio km 497 | promissao km 455 | pirajui km 400 | avai km 367",
+    "width": 8,
+    "map": {
+      "S104": [
+        0
+      ],
+      "S103": [
+        1
+      ],
+      "S102": [
+        2
+      ],
+      "S101": [
+        3
+      ],
+      "S100": [
+        4
+      ],
+      "S099": [
+        5
+      ],
+      "S098": [
+        6
+      ],
+      "S097": [
+        7
+      ]
+    }
+  },
+  {
+    "name": "Rota Mogiana",
+    "kind": "mogiana",
+    "url": "https://www.rotamogiana.com.br/tarifas",
+    "header": "jag jaguariuna sp-340 123.5 0 | est estiva gerbi sp-340 192.8 0 | cbr casa branca sp-340 221.2 0 | moc mococa sp-340 254.6 0 | esp espirito santo do pinhal sp-342 191.8 0 | agp aguas da prata sp-342 240.3 0 | agu aguai sp-344 219.0 0 | sjb sao joao da boa vista sp-344 230.4 1 | ito itobi sp-350 252.1 1",
+    "width": 9,
+    "map": {
+      "S140": [
+        0
+      ],
+      "S141": [
+        1
+      ],
+      "S142": [
+        2
+      ],
+      "S143": [
+        3
+      ],
+      "S144": [
+        4
+      ],
+      "S145": [
+        5
+      ],
+      "S146": [
+        6
+      ],
+      "S147": [
+        7
+      ],
+      "S153": [
+        8
+      ]
+    }
+  },
+  {
+    "name": "Arteris ViaPaulista • Boa Esperança do Sul",
+    "kind": "arteris",
+    "url": "https://www.arteris.com.br/nossas-rodovias/viapaulista/tarifas/tarifa-por-trecho/boa-esperanca-do-sul/",
+    "header": "boa esperanca do sul | categoria de veiculo | tipo de veiculo | numero de eixos | pagamento manual | vias de pagamento automatico",
+    "width": 1,
+    "map": {
+      "S056": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Arteris ViaPaulista • Jaú",
+    "kind": "arteris",
+    "url": "https://www.arteris.com.br/nossas-rodovias/viapaulista/tarifas/tarifa-por-trecho/jahu/",
+    "header": "jau | categoria de veiculo | tipo de veiculo | numero de eixos | pagamento manual | vias de pagamento automatico",
+    "width": 1,
+    "map": {
+      "S057": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Arteris ViaPaulista • Coronel Macedo",
+    "kind": "arteris",
+    "url": "https://www.arteris.com.br/nossas-rodovias/viapaulista/tarifas/tarifa-por-trecho/coronel-macedo/",
+    "header": "coronel macedo | categoria de veiculo | tipo de veiculo | numero de eixos | pagamento manual | vias de pagamento automatico",
+    "width": 1,
+    "map": {
+      "S061": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Arteris ViaPaulista • Botucatu",
+    "kind": "arteris",
+    "url": "https://www.arteris.com.br/nossas-rodovias/viapaulista/tarifas/tarifa-por-trecho/botucatu/",
+    "header": "botucatu | categoria de veiculo | tipo de veiculo | numero de eixos | pagamento manual | vias de pagamento automatico",
+    "width": 1,
+    "map": {
+      "S058": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Arteris ViaPaulista • Itaí",
+    "kind": "arteris",
+    "url": "https://www.arteris.com.br/nossas-rodovias/viapaulista/tarifas/tarifa-por-trecho/itai/",
+    "header": "itai | categoria de veiculo | tipo de veiculo | numero de eixos | pagamento manual | vias de pagamento automatico",
+    "width": 1,
+    "map": {
+      "S060": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Arteris ViaPaulista • Batatais",
+    "kind": "arteris",
+    "url": "https://www.arteris.com.br/nossas-rodovias/viapaulista/tarifas/tarifa-por-trecho/batatais/",
+    "header": "batatais | categoria de veiculo | tipo de veiculo | numero de eixos | pagamento manual | vias de pagamento automatico",
+    "width": 1,
+    "map": {
+      "S138": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Arteris ViaPaulista • Restinga",
+    "kind": "arteris",
+    "url": "https://www.arteris.com.br/nossas-rodovias/viapaulista/tarifas/tarifa-por-trecho/restinga/",
+    "header": "restinga | categoria de veiculo | tipo de veiculo | numero de eixos | pagamento manual | vias de pagamento automatico",
+    "width": 1,
+    "map": {
+      "S139": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Arteris ViaPaulista • São Simão",
+    "kind": "arteris",
+    "url": "https://www.arteris.com.br/nossas-rodovias/viapaulista/tarifas/tarifa-por-trecho/sao-simao/",
+    "header": "sao simao | categoria de veiculo | tipo de veiculo | numero de eixos | pagamento manual | vias de pagamento automatico",
+    "width": 1,
+    "map": {
+      "S128": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Arteris ViaPaulista • Santa Rita do Passa Quatro",
+    "kind": "arteris",
+    "url": "https://www.arteris.com.br/nossas-rodovias/viapaulista/tarifas/tarifa-por-trecho/santa-rita-do-passa-quatro/",
+    "header": "santa rita do passa quatro | categoria de veiculo | tipo de veiculo | numero de eixos | pagamento manual | vias de pagamento automatico",
+    "width": 1,
+    "map": {
+      "S127": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Arteris ViaPaulista • Guatapará",
+    "kind": "arteris",
+    "url": "https://www.arteris.com.br/nossas-rodovias/viapaulista/tarifas/tarifa-por-trecho/guatapara/",
+    "header": "guatapara | categoria de veiculo | tipo de veiculo | numero de eixos | pagamento manual | vias de pagamento automatico",
+    "width": 1,
+    "map": {
+      "S055": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Arteris ViaPaulista • São Carlos",
+    "kind": "arteris",
+    "url": "https://www.arteris.com.br/nossas-rodovias/viapaulista/tarifas/tarifa-por-trecho/sao-carlos/",
+    "header": "sao carlos | categoria de veiculo | tipo de veiculo | numero de eixos | pagamento manual | vias de pagamento automatico",
+    "width": 1,
+    "map": {
+      "S116": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Arteris Intervias • Pirassununga",
+    "kind": "arteris",
+    "url": "https://www.arteris.com.br/nossas-rodovias/intervias/tarifas/tarifa-por-trecho/pirassununga/",
+    "header": "pirassununga | categoria de veiculo | tipo de veiculo | valores",
+    "width": 1,
+    "map": {
+      "S126": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Arteris Intervias • Descalvado",
+    "kind": "arteris",
+    "url": "https://www.arteris.com.br/nossas-rodovias/intervias/tarifas/tarifa-por-trecho/descalvado/",
+    "header": "descalvado | categoria de veiculo | tipo de veiculo | valores",
+    "width": 1,
+    "map": {
+      "S049": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Arteris Intervias • Santa Cruz das Palmeiras",
+    "kind": "arteris",
+    "url": "https://www.arteris.com.br/nossas-rodovias/intervias/tarifas/tarifa-por-trecho/santa-cruz-das-palmeiras/",
+    "header": "santa cruz das palmeiras | categoria de veiculo | tipo de veiculo | valores",
+    "width": 1,
+    "map": {
+      "S048": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Arteris Intervias • Leme",
+    "kind": "arteris",
+    "url": "https://www.arteris.com.br/nossas-rodovias/intervias/tarifas/tarifa-por-trecho/leme/",
+    "header": "leme | categoria de veiculo | tipo de veiculo | valores",
+    "width": 1,
+    "map": {
+      "S125": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Arteris Intervias • Rio Claro",
+    "kind": "arteris",
+    "url": "https://www.arteris.com.br/nossas-rodovias/intervias/tarifas/tarifa-por-trecho/rio-claro/",
+    "header": "rio claro | categoria de veiculo | tipo de veiculo | valores",
+    "width": 1,
+    "map": {
+      "S047": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Arteris Intervias • Araras",
+    "kind": "arteris",
+    "url": "https://www.arteris.com.br/nossas-rodovias/intervias/tarifas/tarifa-por-trecho/araras/",
+    "header": "araras | categoria de veiculo | tipo de veiculo | valores",
+    "width": 1,
+    "map": {
+      "S046": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Arteris Intervias • Iracemápolis",
+    "kind": "arteris",
+    "url": "https://www.arteris.com.br/nossas-rodovias/intervias/tarifas/tarifa-por-trecho/iracemapolis/",
+    "header": "iracemapolis | categoria de veiculo | tipo de veiculo | valores",
+    "width": 1,
+    "map": {
+      "S040": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Arteris Intervias • Mogi Mirim",
+    "kind": "arteris",
+    "url": "https://www.arteris.com.br/nossas-rodovias/intervias/tarifas/tarifa-por-trecho/mogi-mirim/",
+    "header": "mogi mirim | categoria de veiculo | tipo de veiculo | valores",
+    "width": 1,
+    "map": {
+      "S038": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Arteris Intervias • Engenheiro Coelho",
+    "kind": "arteris",
+    "url": "https://www.arteris.com.br/nossas-rodovias/intervias/tarifas/tarifa-por-trecho/engenheiro-coelho/",
+    "header": "engenheiro coelho | categoria de veiculo | tipo de veiculo | valores",
+    "width": 1,
+    "map": {
+      "S039": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "ViaLagos",
+    "kind": "motiva",
+    "url": "https://rodovias.motiva.com.br/vialagos/servicos/calcular-pedagio/",
+    "header": "praca vialagos rodovia rj-124, km 21",
+    "width": 2,
+    "map": {
+      "VIALAGOS": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "name": "Rota 116 • AGETRANSP",
+    "kind": "rota116",
+    "url": "https://www.agetransp.rj.gov.br/operadoras/rota116",
+    "header": "2 eixos rodas duplas x2 | 3,4,5 e 6 eixos dupla x4 | 7 eixos 7d x7",
+    "width": 1,
+    "map": {
+      "RJ116P1": [
+        0
+      ],
+      "RJ116P2": [
+        0
+      ],
+      "RJ116P3": [
+        0
+      ],
+      "RJ116P4": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Rota de Santa Maria",
+    "kind": "santamaria",
+    "url": "https://rotadesantamaria.com.br/pracas-de-pedagio",
+    "header": "II IV VI VII VIII",
+    "width": 1,
+    "map": {
+      "RSM1": [
+        0
+      ],
+      "RSM2": [
+        0
+      ],
+      "RSM3": [
+        0
+      ],
+      "RSM4": [
+        0
+      ],
+      "RSM5": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Morro da Mesa",
+    "kind": "morro",
+    "url": "https://morrodamesa.com.br/tarifas-e-pedagio/",
+    "header": "MT-130 comercial",
+    "width": 1,
+    "map": {
+      "MORRO1": [
+        0
+      ],
+      "MORRO2": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "Eixo SP",
+    "kind": "eixosp",
+    "url": "https://eixosp.com.br/tarifas/",
+    "header": "Eixo SP P1-P21",
+    "width": 21,
+    "map": {
+      "S111": [
+        0
+      ],
+      "S112": [
+        1
+      ],
+      "S050": [
+        2
+      ],
+      "S051": [
+        3
+      ],
+      "S052": [
+        4
+      ],
+      "S110": [
+        5
+      ],
+      "S105": [
+        6
+      ],
+      "S106": [
+        7
+      ],
+      "S107": [
+        8
+      ],
+      "S083": [
+        9
+      ],
+      "S084": [
+        10
+      ],
+      "S085": [
+        11
+      ],
+      "S086": [
+        12
+      ],
+      "S087": [
+        13
+      ],
+      "S088": [
+        14
+      ],
+      "S156": [
+        15
+      ],
+      "S080": [
+        16
+      ],
+      "S081": [
+        17
+      ],
+      "S155": [
+        18
+      ],
+      "S089": [
+        19
+      ],
+      "S082": [
+        20
+      ]
+    }
+  },
+  {
+    "name": "EPR Iguaçu",
+    "kind": "iguacu",
+    "url": "https://epriguacu.com.br/",
+    "header": "8 pp 01 - portico pedagio eletronico santa lucia (norte) | 9 pp 01 - portico pedagio eletronico santa lucia (sul) | 2 pp 02 - praca de pedagio prudentopolis | 3 pp 03 - praca de pedagio candoi | 4 pp 04 - praca de pedagio laranjeiras do sul | 5 pp 05 - praca de pedagio cascavel | 6 pp 06 - praca de pedagio ceu azul | 7 pp 07 - praca de pedagio sao miguel do iguacu | 10 pp 08 - portico pedagio eletronico ampere | 11 pp 09 - portico pedagio eletronico vitorino",
+    "width": 10,
+    "map": {
+      "IG154.0": [
+        0
+      ],
+      "IG156.1": [
+        1
+      ],
+      "F084": [
+        2
+      ],
+      "F085": [
+        3
+      ],
+      "F086": [
+        4
+      ],
+      "F087": [
+        5
+      ],
+      "F088": [
+        6
+      ],
+      "F089": [
+        7
+      ],
+      "IG517.4": [
+        8
+      ],
+      "IG234.3": [
+        9
+      ]
+    },
+    "same": [
+      [
+        0,
+        1
+      ]
+    ]
   }
 ]

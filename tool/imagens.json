@@ -1,0 +1,103 @@
+{
+  "Via SP Serra": {
+    "page": "https://viaappia.com.br/sp-serra-tarifas/",
+    "files": {
+      "https://viaappia.com.br/wp-content/uploads/2026/09/Tarifas-Via-SP-Serra-2026-2027-scaled.png": "8280d1ad9ff15a547247950451082139e493d94b0543caa336e5726df8b892fe"
+    }
+  },
+  "Via Nascentes": {
+    "page": "https://viaappia.com.br/nascentes-tarifas/",
+    "files": {
+      "https://viaappia.com.br/wp-content/uploads/2026/06/Tarifas-Nascentes-2027-2026-scaled.png": "336bc736c5db5a8840ad11fbef5a634b633deae66096c1d765214751d54ee1aa"
+    }
+  },
+  "Via Colinas": {
+    "page": "https://viaappia.com.br/colinas-tarifas/",
+    "files": {
+      "https://viaappia.com.br/wp-content/uploads/2026/06/Tarifas-Colinas-2026-scaled.png": "cbd1e6bb6024e8b0e1fbf24a07aeee50dad1b0fc78ddb3e5b370b53c56d82cdd"
+    }
+  },
+  "EPR Triângulo": {
+    "page": "https://eprtriangulo.com.br/tarifa-de-pedagio/",
+    "files": {
+      "https://eprtriangulo.com.br/wp-content/themes/epr-triangulo/assets/img/tarifas/tarifario-2026-10-22.png": "148e25c2770e9df5f6ae8375c1686662229cf3b03f6dfa8d4931d4e8c80810d5"
+    }
+  },
+  "CS Grãos do Piauí": {
+    "page": "https://csgraosdopiaui.com.br/",
+    "files": {
+      "https://csgraosdopiaui.com.br/wp-content/uploads/2026/06/planilha-2026.jpeg": "bb481716a09869c78504fda335de4a7c2529027ffc0f76bc50fd029e0bcd87d5"
+    }
+  },
+  "EGR": {
+    "page": "https://www.egr.rs.gov.br/tarifas",
+    "files": {
+      "https://www.egr.rs.gov.br/upload/recortes/202205/27170729_22013_GDO.png": "3f3ed3f0b0a9fd82d26935ad4d596345e444f10cfb57fa2c90fd52ddd1756fea",
+      "https://www.egr.rs.gov.br/upload/recortes/202205/27172518_22024_GDO.png": "8dbfe5663e4724d88275476b52ff7f6b8efdabf3418bc84529af99af0113905d",
+      "https://www.egr.rs.gov.br/upload/recortes/202205/27174359_22041_GDO.png": "04e0fe44b0c9d0b75782b3ff39e7ad61dd535126627c18f348ab945daf3746a9",
+      "https://www.egr.rs.gov.br/upload/recortes/202205/27181133_22052_GDO.png": "43053553f15405eebecce1aad2ac1eefe1d5f44aa3089a7983c7879d19718afd",
+      "https://www.egr.rs.gov.br/upload/recortes/202205/27181314_22063_GDO.png": "1b16839bdf93f99346bac39248ba028cbde084926eb87f0b1580e14587cc48c0"
+    }
+  },
+  "Entrevias": {
+    "page": "https://entrevias.com.br/viaje-conosco/tarifas/",
+    "files": {
+      "https://entrevias.com.br/wp-content/uploads/2026/07/P1-Ituverava.jpg": "5724fbe3157729f6802666abacee20fd96f4bcfba698c2f77b2a0664410633ab",
+      "https://entrevias.com.br/wp-content/uploads/2026/07/P2-Sales-Oliveira.jpg": "c259508ccf34602eb1a93ca7307848d1e7440ca3d8d5347698679228099d23cb",
+      "https://entrevias.com.br/wp-content/uploads/2026/07/P3-Sertaozinho.jpg": "7f50853b55a44f03b50f563484dcb92481f981d91c430253d83bdf08d5c4ad8f",
+      "https://entrevias.com.br/wp-content/uploads/2026/07/P4-Pitangueiras.jpg": "ea54e7f8f9d13c378d38e7270bb6a51edee81e36d1b13b298a4a196cdd673318",
+      "https://entrevias.com.br/wp-content/uploads/2026/07/P5-Pongai.jpg": "5a69c22442794fd31b867a9870c859094c16d51b19250286ba3fbab5a139fe74",
+      "https://entrevias.com.br/wp-content/uploads/2026/07/P6-Marilia.jpg": "e2bad7040ebb1a974ffae2b0768a06f4582f8bddd4c7b23f5075221c2d2cea10",
+      "https://entrevias.com.br/wp-content/uploads/2026/07/P7-Echapora.jpg": "9c8c27f9ec9139c1ca5328f002301780f0747480fd2d1660d520ef75db15c533",
+      "https://entrevias.com.br/wp-content/uploads/2026/07/P8-Florinea.jpg": "7eec8e5b06c3b514a6278b962650dcf2e2c40227d755583fc3e57b5d3619b75c"
+    }
+  },
+  "CART": {
+    "page": "https://cartsp.com.br/viaje-conosco/tarifas/",
+    "files": {
+      "https://cartsp.com.br/wp-content/uploads/2026/06/TARIFAS-SITE-2026.png": "1be182d5fd524ae0400e7f02084650937d70a57330c1eb4eedd9e17a5eebe610"
+    }
+  },
+  "EPR Iguaçu": {
+    "page": "https://epriguacu.com.br/tarifas/",
+    "files": {
+      "https://epriguacu.com.br/wp-content/uploads/2026/11/04_Tarifas_Todas_as_Pracas-scaled.jpg": "7c12dc6963ffe9ade8de7d206d8c99312fc97669f68454998438427dc2935803"
+    }
+  },
+  "CSG": {
+    "page": "https://www.csg.com.br/pedagio-eletronico-freeflow/tarifas-e-descontos",
+    "files": {
+      "https://www.csg.com.br/images/tarifas.jpeg": "a0684e8ad10479738863e4e5da6f7db1cf43e530fba716dfa70737944a954757"
+    }
+  },
+  "Way-112": {
+    "page": "https://way112.com.br/servicos/pedagios-e-tarifas/",
+    "files": {
+      "https://way112.com.br/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-10-at-16-scaled.jpg": "639f414da21dd7e543931282b1d9bd9d6dc7496d6e4ae94769ae1d92fed1671e"
+    }
+  },
+  "Way-306": {
+    "page": "https://way306.com.br/servicos/pedagios-e-tarifas/",
+    "files": {
+      "https://way306.com.br/wp-content/uploads/2026/04/WAY-TABELA-PRECOS-4.jpg-4.jpg": "b19743146889f348cd9f2a04fc9e547103595fbe3ea873e0bcc9d46c4d9a149b"
+    }
+  },
+  "Via Brasil MT-100": {
+    "page": "https://mt100.com.br/tarifas-e-formas-de-pagamento/",
+    "files": {
+      "https://mt100.com.br/wp-content/uploads/2026/04/tarifa100.jpg": "bad5c400e5b47b185fb30bc16182df05f721e1ae5e1943da596b0c982f713d1a"
+    }
+  },
+  "Via Brasil MT-246": {
+    "page": "https://mt246.com.br/tarifas-e-formas-de-pagamento/",
+    "files": {
+      "https://mt246.com.br/wp-content/uploads/2026/08/TABELA_MT246-3.jpg": "745751642dfb7f80bd0f16376e12033f7bcf009b7f0054d5a381c2404f95014e"
+    }
+  },
+  "Via Brasil MT-320": {
+    "page": "https://mt320.com.br/tarifas-e-formas-de-pagamento/",
+    "files": {
+      "https://mt320.com.br/wp-content/uploads/2026/12/Valor320.png": "f29c408fa7325f0305ac974bbb93bac72a86cb03835ffdad9b284f76a698ba74"
+    }
+  }
+}
