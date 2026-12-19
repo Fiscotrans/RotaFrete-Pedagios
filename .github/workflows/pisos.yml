@@ -1,0 +1,31 @@
+name: Verificar pisos ANTT
+on:
+  schedule:
+    - cron: '37 10 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: atualizar-pedagios
+jobs:
+  tarifas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Conferir o ato e os 272 pares de coeficientes
+        run: |
+          python3 -B tool/test_pisos.py
+          python3 -B tool/pisos.py
+      - name: Publicar somente a tabela
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- pisos.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'Verificar vigência dos pisos de frete da ANTT'
+          gh auth setup-git
+          git push origin HEAD:main
