@@ -1,15 +1,23 @@
 # Cobertura dos pedágios do RotaFrete
 
-Revisão de 19/12/2026. A unidade é um registro da central. Duas saídas ou dois sentidos podem ter registros separados. Uma praça com cobrança idêntica nos dois sentidos pode ter registro único. Uma faixa de cabine ou uma combinação de entrada e saída não representa, por si só, um pedágio adicional.
+Revisão de 20/12/2026. A unidade é um registro da central. Duas saídas ou dois sentidos podem ter registros separados. Uma praça com cobrança idêntica nos dois sentidos pode ter registro único. Uma faixa de cabine ou uma combinação de entrada e saída não representa, por si só, um pedágio adicional.
 
 ## Como interpretar a cotação
 
-- A central passou de 391 para 482 registros. Todos têm alguma referência para caminhão. O preço depende da quantidade de eixos e pode depender de horário ou acesso. Um campo vazio nunca significa gratuidade.
-- A atualização automática de preços abrange 328 registros. Há 26 tabelas em imagem acompanhadas por comparação de conteúdo, cobrindo 88 registros. Dez da EPR Iguaçu também têm leitura automática pelo mapa da concessionária. Nos demais 78, a troca de imagem gera aviso para o mantenedor. Outros 76 registros usam referências manuais.
-- A marca de revisão em 70 registros impede que o valor entre automaticamente no subtotal. Ocorre em acessos de saída, pontos aproximados, categorias ou tarifas a confirmar. Mesmo nos demais, o operador precisa conferir a rota completa quando a cobertura é parcial.
+- A central passou de 482 para 495 registros. Todos têm alguma referência para caminhão. O preço depende da quantidade de eixos e pode depender de horário ou acesso. Um campo vazio nunca significa gratuidade.
+- A atualização automática de preços abrange 344 registros. Há 26 tabelas em imagem acompanhadas por comparação de conteúdo, cobrindo 88 registros. Dez da EPR Iguaçu também têm leitura automática pelo mapa da concessionária. Nos demais 78, a troca de imagem gera aviso para o mantenedor. Outros 73 registros usam referências manuais.
+- A marca de revisão em 73 registros impede que o valor entre automaticamente no subtotal. Ocorre em acessos de saída, pontos aproximados, categorias ou tarifas a confirmar. Mesmo nos demais, o operador precisa conferir a rota completa quando a cobertura é parcial.
 - Em **Pedágios**, use a busca por nome, rodovia ou operador e o filtro por UF. Abra a linha para ver as categorias e a fonte. Use **Atualizar agora** para consultar a central. O preço exibido é o da categoria completa, antes de descontos de TAG ou frequência.
 - Na [ViaLagos](https://rodovias.motiva.com.br/vialagos/servicos/calcular-pedagio/) confira o período. Na [RJ-116](https://www.agetransp.rj.gov.br/operadoras/rota116) o regulador agrupa de 3 a 6 eixos na mesma categoria e a página cita vigência em 2025. Confirme antes de usar. A [Rota Mogiana](https://www.rotamogiana.com.br/tarifas) informa valores provisórios e o simulador comercial vai até 6 eixos.
 - Em [Santa Lúcia](https://epriguacu.com.br/pedagio-eletronico/), o km 154 atende o norte e o km 156,1 o sul. A [tabela da EPR Iguaçu](https://epriguacu.com.br/tarifas/) termina em oito eixos. O mapa repete o último valor para nove. A central deixa a nona categoria pendente.
+
+## Revisão de 20 de dezembro
+
+- Minas Gerais ganhou nove pórticos da Ecovias das Gerais em cobrança desde [14 de dezembro](https://www.ecoviasdasgerais.com.br/fique-por-dentro/noticias/ecovias-das-gerais-inicia-cobranca-do-pedagio-eletronico-a-0h-de-14-de-dezembro/). A ANTT informa as [coordenadas](https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/ecovias-das-gerais/revisoes-e-reajustes/localizacao-das-pracas-de-pedagio) e as [categorias comerciais de dois a oito eixos](https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/ecovias-das-gerais/revisoes-e-reajustes/tarifas-de-pedagio/tarifas-de-pedagio). Nove eixos ficam para conferência. Os nove pontos da [Motiva Minas SP](https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/motiva-minas-sp/localizacao-das-pracas-de-pedagio) foram conferidos sem duplicar Mairiporã.
+- Na [MT-100](https://mt100.com.br/tarifas-e-formas-de-pagamento/), a tabela de [19 de dezembro](https://mt100.com.br/a-rodovia/) passou a R$ 73,80 por praça para seis eixos. No Paraná, a coleta da [Via Campo](https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/via-campos/tarifa-de-pedagio/tarifas-de-pedagio/tarifa-de-pedagio) cobre Corbélia, Mamborê e Floresta. Floresta permanece sob revisão.
+- Na PA-150, km 52,6, duas cabines em sentidos opostos formam um registro entre Nova Ipixuna e Jacundá. A [Rota do Pará](https://rotadopara.com.br/tarifas/) informa R$ 72,00 para seis eixos. Sete outros locais dessa operadora listados pelo [Sem Parar](https://www.semparar.com.br/pedagios-no-para) aguardam coordenadas conferidas.
+- Via Metropolitana da [Bahia Norte](https://www.cbnorte.com.br/tarifas) e dois acessos de Ipojuca da [Rota do Atlântico](https://rotadoatlantico.com.br/tarifas) entram para consulta. Verifique o acesso e o sentido antes de somar. A VPE-052 é identificada como PE-052 no índice.
+- Consultamos o [histórico da ANTT](https://dados.antt.gov.br/dataset/activity/praca-de-pedagio), [Sem Parar](https://www.semparar.com.br/pedagios), [Guia Pedágio](https://guiapedagio.com.br/estados/), [FiLog](https://filog.com.br/pedagios), [Solve Todays](https://solvetodays.com/pedagios/), [ABCR](https://melhoresrodovias.org.br/tarifas-de-pedagio/) e [Pedágio Eletrônico](https://blog.pedagioeletronico.com.br/tabela-de-pedagio/). Para preços comerciais prevalecem as tabelas das concessionárias e reguladores. Contagens de cabines, pórticos em teste e preços de carro não foram convertidos em cobranças de caminhão.
 
 ## Levantamento nas 27 unidades da Federação
 
@@ -21,20 +29,20 @@ Um zero indica ausência de registros na versão publicada. Não permite conclui
 | AL | 0 | 0 | 0 | 0 |
 | AM | 0 | 0 | 0 | 0 |
 | AP | 0 | 0 | 0 | 0 |
-| BA | 6 | 0 | 6 | 0 |
+| BA | 7 | 0 | 7 | 1 |
 | CE | 0 | 0 | 0 | 0 |
 | DF | 0 | 0 | 0 | 0 |
 | ES | 7 | 0 | 7 | 0 |
 | GO | 30 | 14 | 30 | 0 |
 | MA | 0 | 0 | 0 | 0 |
-| MG | 79 | 9 | 46 | 5 |
+| MG | 88 | 18 | 55 | 5 |
 | MS | 18 | 0 | 9 | 0 |
 | MT | 24 | 2 | 15 | 0 |
-| PA | 1 | 0 | 1 | 0 |
+| PA | 2 | 0 | 2 | 0 |
 | PB | 0 | 0 | 0 | 0 |
-| PE | 5 | 0 | 5 | 2 |
+| PE | 7 | 0 | 7 | 4 |
 | PI | 4 | 0 | 0 | 0 |
-| PR | 41 | 10 | 34 | 7 |
+| PR | 41 | 10 | 37 | 7 |
 | RJ | 22 | 3 | 22 | 6 |
 | RN | 0 | 0 | 0 | 0 |
 | RO | 7 | 7 | 7 | 0 |
@@ -44,11 +52,11 @@ Um zero indica ausência de registros na versão publicada. Não permite conclui
 | SE | 0 | 0 | 0 | 0 |
 | SP | 197 | 20 | 121 | 50 |
 | TO | 2 | 0 | 2 | 0 |
-| Total | 482 | 71 | 328 | 70 |
+| Total | 495 | 80 | 344 | 73 |
 
 ## Cadastro federal
 
-A [base de praças da ANTT](https://dados.antt.gov.br/dataset/praca-de-pedagio), atualizada em 17/12/2026, forneceu 289 linhas em 13 UFs. A central relacionou 218 delas a 209 registros. As outras 71 ficam separadas no arquivo de conferência.
+A [base de praças da ANTT](https://dados.antt.gov.br/dataset/praca-de-pedagio), consultada em 20/12/2026, forneceu 289 linhas em 13 UFs. A central relacionou 218 delas a 209 registros. As outras 71 ficam separadas no arquivo de conferência.
 
 | Motivo | Linhas |
 |---|---:|

@@ -178,7 +178,9 @@ def stage(src, by_id, content, today, initial=False):
                     raise ValueError('variação acima de 25% para revisão')
         # Só extrapolar quando a publicação prevê uma tarifa unitária linear.
         base = matrix[0]['6'] // 6
-        linear = src['kind'] in ('antt','eixo','motiva','viarondon') and all(v == base*int(n) for n,v in matrix[0].items())
+        linear = (not src.get('publishedOnly')
+                  and src['kind'] in ('antt','eixo','motiva','viarondon')
+                  and all(v == base*int(n) for n,v in matrix[0].items()))
         row[7] = base if linear else None
         row[9] = src['url']
         info.update(rates=matrix, checked=today, automatic=True)

@@ -103,6 +103,18 @@ def mogiana(page, norm, cents, download):
 
 
 def extra(kind,page,norm,cents,Tables,download):
+    if kind=='rotapara':
+        # Ler apenas dados publicados, sem executar scripts da concessionária.
+        rows = re.findall(
+            r"category:\s*'Caminhão[^']*',\s*axes:\s*([2-9]),\s*"
+            r"multiplier:\s*'([2-9]),0',\s*price:\s*'R\$ ([0-9]+,[0-9]{2})',\s*type:\s*'pesado'",
+            page)
+        if [(a,m) for a,m,_ in rows] != [(str(n),str(n)) for n in range(2,10)]:
+            raise ValueError('categorias de pesados da Rota do Pará alteradas')
+        rates = {a:cents(v) for a,_,v in rows}
+        if any(2*v != int(a)*rates['2'] for a,v in rates.items()):
+            raise ValueError('multiplicador incompatível na Rota do Pará')
+        return 'rota do para | pesado | 2 a 9 eixos', [rates]
     if kind=='motiva':
         return motiva(page,norm)
     if kind=='arteris':

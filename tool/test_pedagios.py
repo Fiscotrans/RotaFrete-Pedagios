@@ -18,6 +18,23 @@ class Precos(unittest.TestCase):
         self.src = {'kind':'antt','header':'sudeste','width':1,'url':'https://exemplo.invalid','map':{'A':[0]}}
         self.old = up.stage(self.src,{'A':[None]*12+[{}]},tabela(10),'2026-01-01',True)
 
+    def test_apenas_categorias_publicadas(self):
+        src = dict(self.src,publishedOnly=True)
+        row = up.stage(src,self.old,tabela(11),'2026-10-01')['A']
+        self.assertIsNone(row[7])
+        self.assertEqual(row[12]['rates'][0]['6'],6600)
+        self.assertNotIn('9',row[12]['rates'][0])
+
+    def test_rota_para(self):
+        page = ''.join(f"category: 'Caminhão', axes: {n}, multiplier: '{n},0', "
+                       f"price: 'R$ {12*n},00', type: 'pesado'" for n in range(2,10))
+        src = dict(self.src,kind='rotapara',header='rota do para | pesado | 2 a 9 eixos')
+        self.assertEqual(up.extract(src,page)['A'][0]['9'],10800)
+        for bad in (page+page,page.replace('72,00','71,00'),page.replace("multiplier: '6,0'", "multiplier: '5,0'"),
+                    page.replace('pesado','leve',1)):
+            with self.assertRaises(ValueError):
+                up.extract(src,bad)
+
     def test_reajuste(self):
         new = up.stage(self.src,self.old,tabela(11),'2026-10-01')
         self.assertEqual(new['A'][7],1100)
@@ -99,6 +116,10 @@ class Precos(unittest.TestCase):
         self.assertTrue(all(r[7] or r[12].get('rates') or r[12].get('review') for r in rows))
         for key in ['F027','F028','F091','F092','S001','S028','S075']:
             self.assertTrue(gates[key][12]['review'])
+        mg = [gates[f'FEG{n:02}'] for n in range(1,10)]
+        self.assertEqual([r[2] for r in mg],['BR-116']*5+['BR-251']*4)
+        self.assertTrue(all(r[12]['flow'] and r[12]['automatic'] and r[7] is None for r in mg))
+        self.assertEqual(len({tuple(r[5:7]) for r in mg}),9)
         self.assertEqual(gates['F027'][8],'Ecovias Rio Minas')
         self.assertNotIn('9',gates['S140'][12]['rates'][0])
         self.assertNotIn('8',gates['RJ116P1'][12]['rates'][0])

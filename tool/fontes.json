@@ -861,6 +861,9 @@
       ],
       "CBA5": [
         0
+      ],
+      "CBA6": [
+        0
       ]
     }
   },
@@ -878,6 +881,12 @@
         0
       ],
       "CRA3": [
+        0
+      ],
+      "CRA4": [
+        0
+      ],
+      "CRA5": [
         0
       ]
     }
@@ -1623,5 +1632,74 @@
         1
       ]
     ]
+  },
+  {
+    "name": "Ecovias das Gerais",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/ecovias-das-gerais/revisoes-e-reajustes/tarifas-de-pedagio/tarifas-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | p1 | p2 | p3 | p4 | p5 | p6 | p7 | p8 | p9 | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 9,
+    "map": {
+      "FEG01": [
+        0
+      ],
+      "FEG02": [
+        1
+      ],
+      "FEG03": [
+        2
+      ],
+      "FEG04": [
+        3
+      ],
+      "FEG05": [
+        4
+      ],
+      "FEG06": [
+        5
+      ],
+      "FEG07": [
+        6
+      ],
+      "FEG08": [
+        7
+      ],
+      "FEG09": [
+        8
+      ]
+    },
+    "publishedOnly": true
+  },
+  {
+    "name": "Via Campo",
+    "kind": "antt",
+    "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/via-campos/tarifa-de-pedagio/tarifas-de-pedagio/tarifa-de-pedagio",
+    "header": "categoria de veiculo | tipo de veiculo | numero de eixos | rodagem | multiplicador da tarifa | valores a serem praticados (r$) | p3 | p4 | p5 | 1 | automovel, caminhonete e furgao | 2 | simples | 1,0",
+    "width": 3,
+    "map": {
+      "F094": [
+        0
+      ],
+      "F093": [
+        1
+      ],
+      "F106": [
+        2
+      ]
+    },
+    "publishedOnly": true
+  },
+  {
+    "name": "Rota do Pará",
+    "kind": "rotapara",
+    "url": "https://rotadopara.com.br/tarifas/",
+    "header": "rota do para | pesado | 2 a 9 eixos",
+    "width": 1,
+    "map": {
+      "RPA526": [
+        0
+      ]
+    },
+    "publishedOnly": true
   }
 ]
